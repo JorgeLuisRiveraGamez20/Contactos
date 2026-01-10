@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+.contacto {
+    width: 100%;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contenedor-contacto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nombres {
+    font-size: 16px;
+    width: 100%;
+    font-family: sans-serif;
+}
+
+.telefono, .correo {
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+.contenedor-acciones {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-editar, .btn-eliminar {
+    text-decoration: none;
+}
+
+.btn-editar2, .btn-eliminar2 {
+    width: 110px;
+    height: 32px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+}
+
+.btn-editar2 {
+    background-color: #2563eb;
+}
+
+.btn-eliminar2 {
+    background-color: #dc2626;
+}
+
+.btn-editar2:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-eliminar2:hover {
+    background-color: #b91c1c;
+}
+
+.sin-contactos {
+    text-align: center;
+    font-size: 22px;
+    margin: 40px 0;
+    font-family: sans-serif;
+    color: #5f9ea0;
+}
+
+@media (max-width: 600px) {
+
+    .contenedor-contacto {
+        flex-direction: column;
+    }
+
+    .contenedor-acciones {
+        justify-content: center;
+    }
+
+    .btn-editar2, .btn-eliminar2 {
+        width: 100%;
+    }
+}

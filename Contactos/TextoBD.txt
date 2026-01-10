@@ -1,0 +1,9 @@
+estructura de la base de datos en MyAdmin
+
+create database contactos
+
+create table contacto (
+id_contacto int auto_increment primary key,
+nombre varchar(30),
+telefono varchar(10),
+correo varchar(100))																					

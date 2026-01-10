@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #5f9ea0;
+}
+
+.titulo {
+    text-align: center;
+    margin-top: 25px;
+    font-family: sans-serif;
+    color: #fff;
+}
+
+.formulario {
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    margin: auto;
+    margin-top: 25px;
+}
+
+.grupo {
+    margin-bottom: 15px;
+}
+
+.input {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #5f9ea0;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.contenedor-btn-guardar {
+    margin-top: 20px;
+}
+
+.btn-guardar {
+    width: 100%;
+    padding: 12px;
+    background: #5f9ea0;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-guardar:hover {
+    background: #5f9eb2;
+    transform: translateY(-2px);
+}
+
+.btn-guardar:active {
+    transform: translateY(0);
+}
+
+.contenedor-contactos {
+    width: 100%;
+    max-width: 750px;
+    min-height: 200px;
+    background-color: #fff;
+    margin: 25px auto;
+    border-radius: 10px;
+    overflow-y: auto;
+    padding: 10px;
+}
